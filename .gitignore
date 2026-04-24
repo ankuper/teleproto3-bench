@@ -1,0 +1,23 @@
+# Go build output
+/bench
+/dist/
+*.exe
+*.out
+*.test
+
+# Go module cache
+vendor/
+
+# Local results / test artefacts
+results/
+*.log
+*.tmp
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Coverage
+*.coverprofile
+coverage.html
