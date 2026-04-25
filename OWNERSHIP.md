@@ -2,7 +2,7 @@
 
 ## Maintainer
 
-- **@toxeh** — primary maintainer.
+- **@ankuper** — primary maintainer.
 
 Per-area CODEOWNERS pointers live in `.github/CODEOWNERS` when populated.
 
@@ -21,9 +21,9 @@ Other issues → best-effort response.
 
 ## Relationship to other repos
 
-- [`toxeh/teleproto3`](https://github.com/toxeh/teleproto3) — protocol + reference library; consumed by this repo.
-- [`toxeh/teleproto3-installer`](https://github.com/toxeh/teleproto3-installer) — provisions servers this repo benchmarks.
+- [`ankuper/teleproto3`](https://github.com/ankuper/teleproto3) — protocol + reference library; consumed by this repo.
+- [`ankuper/teleproto3-installer`](https://github.com/ankuper/teleproto3-installer) — provisions servers this repo benchmarks.
 
 ## Succession
 
-If @toxeh is unreachable for 90 days, the community may nominate a successor via a GitHub issue; consensus process per the teleproto3 ecosystem governance.
+If @ankuper is unreachable for 90 days, the community may nominate a successor via a GitHub issue; consensus process per the teleproto3 ecosystem governance.

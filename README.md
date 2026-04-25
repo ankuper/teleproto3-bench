@@ -1,6 +1,6 @@
 # teleproto3-bench
 
-Go benchmark harness for [Teleproto3](https://github.com/toxeh/teleproto3) — performance, regression, and load testing for servers and reference implementations.
+Go benchmark harness for [Teleproto3](https://github.com/ankuper/teleproto3) — performance, regression, and load testing for servers and reference implementations.
 
 ---
 
@@ -24,7 +24,7 @@ Output is JSON; compare with the published numbers in each scenario's `baseline.
 ## Scope
 
 - **In scope:** throughput / latency / connection-churn benchmarks, scenario-driven load generation, timing-fingerprint regression detection, memory / CPU profiling.
-- **Out of scope:** protocol conformance (see [`toxeh/teleproto3/conformance/`](https://github.com/toxeh/teleproto3/tree/main/conformance)), security testing, end-user UX testing.
+- **Out of scope:** protocol conformance (see [`ankuper/teleproto3/conformance/`](https://github.com/ankuper/teleproto3/tree/main/conformance)), security testing, end-user UX testing.
 
 ## Licence
 

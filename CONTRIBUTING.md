@@ -28,6 +28,6 @@ SemVer. Tags `vX.Y.Z`. Releases ship: (a) the `bench` binary for macOS/Linux amd
 
 ## Relationship to other repos
 
-- Consumes [`toxeh/teleproto3`](https://github.com/toxeh/teleproto3) protocol and reference library for in-process synthetic workloads.
-- Exercises servers provisioned by [`toxeh/teleproto3-installer`](https://github.com/toxeh/teleproto3-installer).
-- Distinct from [`toxeh/teleproto3/conformance/`](https://github.com/toxeh/teleproto3/tree/main/conformance): conformance validates behaviour; bench measures performance.
+- Consumes [`ankuper/teleproto3`](https://github.com/ankuper/teleproto3) protocol and reference library for in-process synthetic workloads.
+- Exercises servers provisioned by [`ankuper/teleproto3-installer`](https://github.com/ankuper/teleproto3-installer).
+- Distinct from [`ankuper/teleproto3/conformance/`](https://github.com/ankuper/teleproto3/tree/main/conformance): conformance validates behaviour; bench measures performance.
